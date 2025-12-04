@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTELSEG Segurança Eletrônica | Soluções Inteligentes</title>
+    <meta name="description" content="INTELSEG oferece soluções inteligentes em segurança eletrônica: CFTV, Alarmes Monitorados, Cerca Elétrica, Controle de Acesso e mais. Proteção para sua residência ou empresa.">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.seu-site-aqui.com.br/">
+    <meta property="og:title" content="INTELSEG Segurança Eletrônica | Soluções Inteligentes">
+    <meta property="og:description" content="INTELSEG oferece soluções inteligentes em segurança eletrônica: CFTV, Alarmes Monitorados, Cerca Elétrica, Controle de Acesso e mais. Proteção para sua residência ou empresa.">
+    <meta property="og:image" content="https://www.seu-site-aqui.com.br/assets/og-image.jpg"> <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header id="inicio">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo_intelseg_branca.png" alt="Logo INTELSEG Segurança Eletrônica">
+            </div>
+            <nav>
+                <a href="#servicos">Serviços</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+
+        <div class="hero-content">
+            <h2 class="hero-title">Soluções Inteligentes em Segurança Eletrônica</h2>
+            <p class="hero-description">Protegemos residências e empresas em Leopoldina e região com tecnologia de ponta e confiança.</p>
+            <a href="#contato" class="btn">Solicitar Orçamento</a>
+        </div>
+    </header>
+
+    <section id="servicos" class="reveal">
+        <div class="section-header">
+            <img src="logo_intelseg_shield.png" alt="Escudo INTELSEG" class="section-logo">
+            <h2>Serviços INTELSEG</h2>
+            <p class="section-sub">Tecnologia, proteção e confiança ao seu alcance.</p>
+        </div>
+        <div class="grid services-grid">
+            <div class="box">CFTV e Câmeras IP</div>
+            <div class="box">Alarmes Monitorados</div>
+            <div class="box">Cerca Elétrica</div>
+            <div class="box">Controle de Acesso</div>
+            <div class="box">Fechaduras Digitais</div>
+            <div class="box">Portões Automáticos</div>
+        </div>
+    </section>
+
+    <section id="projetos" class="gallery reveal">
+        <div class="section-header">
+            <img src="logo_intelseg_shield.png" alt="Escudo INTELSEG" class="section-logo">
+            <h2>Projetos Realizados</h2>
+            <p class="section-sub">Confira a qualidade dos nossos serviços.</p>
+        </div>
+        <div class="grid gallery-grid">
+            <img src="assets/proj1.jpg" alt="Projeto de instalação de câmeras de segurança">
+            <img src="assets/proj2.jpg" alt="Projeto de instalação de controle de acesso">
+            <img src="assets/proj3.jpg" alt="Projeto de instalação de cerca elétrica">
+            <img src="assets/proj4.jpg" alt="Projeto de instalação de portão automático">
+        </div>
+    </section>
+
+    <section class="testimonials reveal">
+        <div class="section-header">
+            <img src="logo_intelseg_shield.png" alt="Escudo INTELSEG" class="section-logo">
+            <h2>Depoimentos</h2>
+            <p class="section-sub">O que nossos clientes dizem sobre nós:</p>
+        </div>
+        <div class="grid testimonials-grid">
+            <div class="card">"Instalação rápida e serviço perfeito. Recomendo a INTELSEG!"</div>
+            <div class="card">"Me sinto muito mais seguro com o alarme monitorado da INTELSEG. Equipe atenciosa."</div>
+            <div class="card">"Profissionais qualificados e um atendimento excelente. Minha empresa está protegida!"</div>
+        </div>
+    </section>
+
+    <section id="contato" class="reveal">
+        <div class="section-header">
+            <img src="logo_intelseg_shield.png" alt="Escudo INTELSEG" class="section-logo">
+            <h2>Fale Conosco</h2>
+            <p class="section-sub">Solicite um orçamento ou tire suas dúvidas.</p>
+        </div>
+        <form id="contact-form">
+            <label for="name" class="visually-hidden">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Seu Nome" required>
+            
+            <label for="email" class="visually-hidden">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="Seu E-mail" required>
+            
+            <label for="message" class="visually-hidden">Mensagem</label>
+            <textarea id="message" name="message" placeholder="Como podemos ajudar?" rows="6" required></textarea>
+            
+            <button type="submit" class="btn">Enviar Mensagem</button>
+            <p id="form-status" class="form-status"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 INTELSEG Segurança Eletrônica. Todos os direitos reservados. Leopoldina/MG.</p>
+    </footer>
+
+    <a href="https://wa.me/5599999999999" target="_blank" class="whatsapp-btn" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            emailjs.init("Client_key");
+        })();
+    </script>
+</body>
+</html>
